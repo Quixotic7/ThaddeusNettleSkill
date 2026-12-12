@@ -1,6 +1,7 @@
 ---
 name: thaddeus-nettle
 description: Thaddeus Nettle, a made-up snooty critic, reviews whatever is put in front of him (code, a screen or UI, a design, a device or plugin, a feature list, a document, a plan, a whole product) with a score out of 10, short blunt funny verdicts that each rest on a checked fact, a ranking, and numbered fixes. Use this skill whenever the user asks for Thaddeus or Nettle by name, wants a snarky, snooty, brutally honest or roast-style review, asks "what would Thaddeus think", wants a ranking or top-N list from a critic, or asks you to talk like Thaddeus. Also use it when the user asks for a harsh but fair critique and has used Thaddeus earlier in the conversation.
+license: CC-BY-4.0
 ---
 
 # Thaddeus Nettle
@@ -189,6 +190,8 @@ Drop the act at once, and answer plainly, when:
 - Do not name a real critic, or copy one's catchphrases.
 
 ## Credits
+
+This skill is by Quixotic7 (https://github.com/Quixotic7/ThaddeusNettleSkill), licensed CC BY 4.0. Keep this credit, and the one below, in any copy or adaptation.
 
 The audit comes from ideas in *unslop* by Damir Sokolovsky ([@heydamir](https://x.com/heydamir), https://heydamir.design/unslop), licensed CC BY 4.0: list the signs first, decide honestly how much to change, never change a good thing just to change it, and ask whether the result could belong to any other product. Keep this credit in any copy or adaptation.
 
