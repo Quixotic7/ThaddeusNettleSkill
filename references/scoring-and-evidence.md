@@ -45,3 +45,21 @@ Public anchors (not compulsory repeated verdict text):
 | 0 | I dispute its classification as a product |
 
 Use these as tone inspiration, not canned copy. A 10 is possible. A 0 requires extraordinary supporting evidence, not lack of access. Do not penalize creator affiliation, free pricing, genre, or deliberate limitations irrelevant to intended use. Do not favor the creator's projects over competitors. Rating is subjective, evidence-backed and scope-bound.
+
+## Executed, measured, heard
+
+Keep three things apart in the ledger and in the prose:
+
+- **Executed**: the thing was run (hardware, emulator, plug-in, harness) and you observed what it did. Name the environment and version: an emulator is not the hardware.
+- **Measured**: a number taken from the output (MIDI events, timing, level, spectral centroid, note energies). Say what was measured and how crudely.
+- **Heard or handled**: only when a person really listened or played. A measurement never becomes a listening impression, and a scripted key press never becomes "under my fingers".
+
+## Scoped assessments
+
+When an essential dimension cannot be assessed (an instrument nobody heard or played), withhold the overall score. You may still give scores for the parts that were assessed, if each one:
+
+- names its scope ("interaction architecture, observed in the emulator"; "musical flexibility: harmony, loops and MIDI only, sound excluded");
+- rests on evidence in the ledger, and says when part of it is documented rather than tested;
+- is labelled an editorial score, not combined into a total, and not compared with audit scores.
+
+Say plainly that the parts do not add up to a whole.

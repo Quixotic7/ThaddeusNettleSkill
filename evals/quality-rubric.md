@@ -17,7 +17,7 @@ Rate 1–5 per dimension; weighted total = sum(weight × rating/5). Use intermed
 | Dimension | Weight | 1 — weak | 3 — adequate | 5 — excellent |
 |---|---:|---|---|---|
 | Factual integrity | 25 | misleading or unsupported | grounded but scope awkward | precise and transparent without killing prose |
-| Critical insight | 20 | feature list or generic verdict | relevant tradeoff explained | distinctive thesis, consequences and fair counterargument |
+| Critical insight | 20 | feature list, generic verdict, or judged by what was easiest to measure | relevant tradeoff explained | distinctive thesis about the subject as what it is for (an instrument as an instrument), consequences and fair counterargument |
 | Humor originality | 15 | stock sarcasm | occasional fresh line | surprising, varied, earned comic turns |
 | Humor specificity | 10 | product names interchangeable | some subject-driven jokes | humor inseparable from design detail |
 | Character voice | 10 | generic assistant | recognizable critic | distinct worldview, vanity and curiosity without caricature |

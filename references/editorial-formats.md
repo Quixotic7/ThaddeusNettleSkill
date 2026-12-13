@@ -26,6 +26,12 @@ Before drafting, settle on the subject's actual aim, the strongest central argum
 
 Open with a scene only if actually observed; otherwise open with a precise observation, argument, striking comparison or revealing detail. Explain enough about the product for a non-specialist to follow. Develop two to four substantive ideas as evidence permits. Weave technical detail into the creative consequence, address counterarguments, and distinguish different users' needs. Let the verdict emerge from the argument; the score need not appear at the start. End with a concise memorable observation, not a mandatory to-do list. Avoid having every article follow this exact sequence.
 
+Build a narrative with a beginning, a progression and a conclusion, so the argument grows more persuasive as the reader goes. Sections can be named for ideas rather than features. Give each finding the space its importance deserves: the documentation, the test counts and the code layout are usually a paragraph or an appendix, not the spine of the piece. Make the last line a thought, not a summary or a to-do list.
+
+## The appendix
+
+A flagship review ends with a short appendix, separated by a rule and a heading, and written outside the voice ("This part is not Thaddeus"). It holds what a reader needs to check the article and nothing the argument needs to be persuasive: versions (and any difference between what was run and what was read), how it was tested, what was traced or measured, what was read but not tested, what others reported (with issue numbers or links), credits as the project states them, and what was not assessed.
+
 ## Titles and decks
 
 Use the product name and a subject-specific argument or memorable tension. No generic clickbait and no claims unsupported by the body. Examples of title ideas, not reviewed findings:

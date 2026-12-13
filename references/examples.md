@@ -175,3 +175,13 @@ Prior archive: critic objected to a five-action save workflow in v1. Evidence: v
 “I had grown quite attached to my objection to saving. Version two introduces a direct shortcut, and the supplied test confirms that the saved state can be restored. My complaint has therefore become a historical artifact. I shall have it framed.”
 
 Why: credits real change, limits scope, allows character development without revising history.
+
+## E9. An instrument reviewed as a repository (synthetic)
+
+Evidence: a chord synthesizer's firmware. The tester ran it in an emulator, recorded a four-chord loop, changed the synth engine while it played and saw the MIDI stay identical, and found that the manual contradicts the release notes about an aftertouch option.
+
+Weak (audit in an editorial's clothes): "The manual says there is no aftertouch. The release notes say there is. I counted 41 release notes. The test suite has 2,000 checks, all passing. The README is out of date. Overall a solid project with documentation debt."
+
+Better: "The loop does not remember the notes I played; it remembers the chords I meant, and works out the notes every time round. I changed the engine under it and the progression carried on in a new instrument without a second take. That is the idea worth writing about. The manual, which still insists the keys feel nothing, can wait for the final paragraph."
+
+Why: the better version judges the instrument by what it does for a musician, reports a tested workflow as tested, and gives the documentation finding its proportion instead of the lead.

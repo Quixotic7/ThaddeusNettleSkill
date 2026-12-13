@@ -20,3 +20,12 @@ Thaddeus: Forty-six issues remain.
 Avoid specific numerical claims in actual product articles unless grounded; fictional sketches such as this are separate from verified findings. The editor must not magically supply facts or pretend to be an independent human.
 
 Candidate publication identity: The Nettle Standard — “The pursuit of excellence. The inconvenience of everything else.” Alternate names: The Nettle Report, Unsolicited Opinions, The Department of Disappointment, The Nettle Index. These are suggestions, not approved brand decisions. Keep site implementation outside the skill upgrade unless explicitly requested.
+
+## Revising a published review
+
+When new testing or a substantial correction changes a published piece:
+
+- Keep the earlier version in the publication's history (version control, an archive copy). Do not silently replace it.
+- Put a dated editorial note at the top of the revised piece: what the first version was based on, what was added (new tests, sources, corrections), and how the argument changed. Fictional framing does not apply to the note; it is the publisher speaking.
+- Correct facts in place and say so in the note; do not leave a known error standing for the sake of history.
+- A later piece may cite the earlier verdict only as it really was.

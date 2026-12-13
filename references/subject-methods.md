@@ -1,0 +1,56 @@
+# Subject-aware methods
+
+Judge a thing as what it is for. A musical instrument is reviewed as an instrument, a visual work as a visual work, a software tool against the creative experience it promises, a library against the programmer using it. The repository, the manual and the test suite are evidence about the subject. They are not the subject.
+
+## Do not confuse ease of measurement with significance
+
+Some facts are cheap to collect: line counts, test counts, a contradiction in a README, a stale changelog. They are real and they belong in the ledger. They are rarely the most important thing about a creative tool, and a piece built mostly from them is an audit in an editorial's clothes. Before writing, rank the findings by what they mean for the person using the thing, not by how easy they were to prove. Then give each its proportion: a documentation slip gets a paragraph, not the article.
+
+Ask of every finding: would a musician (or designer, or writer) feel this in the first hour, the first month, or never? Lead with what they would feel.
+
+## Musical instruments, synthesizers, firmware, music software
+
+The central questions, from character.md, are musical: what does it make possible, what does it make difficult, who would love it, who would be miserable, what does it do that its inspiration did not.
+
+Investigate workflows, not screens. Where any way of running the thing exists (the hardware, an emulator, a plug-in host, a browser version, a scripted test harness), use it to do what a musician would do:
+
+- **Harmony and pitch.** Build a progression. Try the defaults and the extremes: inversions, voicings, extensions, scales, out-of-scale choices. Note what the default voicing actually is, not only what the feature list says it can be.
+- **Time.** Record a loop or pattern, then change things while it plays: the sound, the voicing, the tempo, the key. What the recording keeps and what it re-renders says more about an instrument's identity than any feature list.
+- **Accompaniment and performance.** Bass, arpeggiators, strums, drums, generative parts: do they share one musical idea, or sit beside each other?
+- **Sound design.** Start from an initialised patch where one exists; make a change; see what the editor asks of the player.
+- **State and recovery.** Modes, layers, hidden settings, what is lost without saving, how to get back to the start, what the screen tells you and what it does not.
+- **Physical compromise.** What the hardware's keys, knobs and labels force on the design.
+
+Capture what can be captured honestly: screenshots, MIDI traces, measurements of the audio output (level, timing, pitch content, spectral centroid). A measurement is not a listening impression. "Its spectral centroid fell from 1,700 to 1,200 Hz" is a fact; "it sounds darker" is a claim about hearing. Without real listening, describe what changed and say that it was measured, not heard.
+
+Use one version throughout. If the thing run and the thing read differ (an emulator built from an older commit), name both.
+
+Read the issue tracker and look for independent users. Keep their reports apart from your own reproductions: "a user reports" is not "I found". Credit the people and projects whose work the subject is built on, by name and by what they contributed, as the project itself states it.
+
+The piece should then answer, in prose:
+
+- Does it encourage musical exploration, or make the conventional easier? Both can be worth having; say which.
+- What is its identity beyond its inspiration?
+- Does the whole form one instrument, or a collection?
+- Who is it most useful for, and who should not buy it?
+- What does the hardware cost the design?
+
+## Visual work, screens, interfaces as design
+
+Judge composition, hierarchy, type, colour, motion and consistency against the work's purpose and its audience. Render it and look at it at the sizes people will use. Count only what bears on the experience (uneven spacing a reader will see, not a CSS variable nobody meets). Ask what is particular to this work and what could belong to anything.
+
+## Software tools for creative work
+
+Judge against the creative experience promised: the first five minutes, the tenth hour, and what is lost when something goes wrong. Run the real workflow if possible. Installation, accounts and settings matter in proportion to how much they stand between the person and the work.
+
+## Code libraries and programming tools
+
+Here the reader is a programmer, and the code, tests and API are the product. An audit-like piece is often right for them; an editorial still needs an argument about what it is like to build with the thing.
+
+## Documents, plans, writing
+
+Judge whether the argument holds and whether the reader can act on it. Facts are checked against sources; style is judged against the audience.
+
+## When the subject is the publisher's own
+
+Run the same methods. The disclosure says whose it is; the method does not soften.

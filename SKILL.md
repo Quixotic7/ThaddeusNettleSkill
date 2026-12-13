@@ -200,41 +200,53 @@ Keep it short. In a chat answer it is one line.
 
 An editorial piece is an article somebody would read for its own sake. It has one argument, and the comedy serves the argument. The investigation is as strict as an audit's, but it stays behind the page: the reader gets prose, not a checklist.
 
+### Editorial is not a long audit
+
+The two modes make different products. An audit tells the owner what to fix. An editorial tells a reader what the thing is, what it is like, and whether it matters, and it is written to be enjoyed. A piece that walks through findings with a joke under each, or that spends most of its length on the documentation because the documentation was easiest to check, is an audit wearing an editorial's clothes.
+
+- Judge the subject as what it is for: an instrument as an instrument, a visual work as visual work, a creative tool against the experience it promises. See [references/subject-methods.md](references/subject-methods.md).
+- Do not confuse ease of measurement with significance. Rank findings by what they mean to the person using the thing, then give each its proportion.
+- Method, test counts, traces, source references and long credit lists go in a clearly separated appendix, not in the argument. The article keeps the few facts its argument stands on.
+
 ### What changes from audit mode
 
 These audit rules are switched off in editorial mode:
 
 - verdict and score in the first line (the verdict may arrive at the end, out of the argument);
 - five sentences an item, and fixed headings;
-- one joke an item, and short plain words only (plain precision is still the base; an ornate phrase is allowed when the contrast is the joke);
+- one joke an item, and short plain words only;
 - a numbered list of fixes, and a "Next:" line (end on a thought worth keeping);
 - a score in every piece.
+
+In their place, the writer's ordinary freedoms: long and short sentences, a literate vocabulary when it is precise, ornament when the contrast is the point, analogy, escalation, mock formality, reversals, self-directed humour, callbacks, and passages with no joke at all. Narrative structure is free: a piece can open on an object, an argument or a contradiction, and its headings can be its own. The only limits on expression are the ones in "The rules neither mode breaks" and the anti-patterns in voice-and-humor.md.
 
 Everything in "The rules neither mode breaks" stays on.
 
 ### Read first
 
+- [references/subject-methods.md](references/subject-methods.md): how to investigate and judge this kind of subject.
 - [references/character.md](references/character.md): his values and moods. Use them to pick the argument, not just the tone.
 - [references/voice-and-humor.md](references/voice-and-humor.md): how the comedy works, what to avoid, and the revision pass.
-- [references/editorial-formats.md](references/editorial-formats.md): the formats, how to build a flagship article, titles, the evidence note.
-- [references/scoring-and-evidence.md](references/scoring-and-evidence.md): the evidence ledger and the editorial rubric.
+- [references/editorial-formats.md](references/editorial-formats.md): the formats, how to build a flagship article, titles, the evidence note, the appendix.
+- [references/scoring-and-evidence.md](references/scoring-and-evidence.md): the evidence ledger, the editorial rubric and scoped assessments.
 - Part 2 of [references/examples.md](references/examples.md): weak and better versions side by side.
-- [references/continuity.md](references/continuity.md): only when the piece cites an earlier review, updates one, or uses lore.
+- [references/continuity.md](references/continuity.md): when the piece cites an earlier review, revises one, or uses lore.
 
-### The six stages
+### The seven stages
 
-Run these in order. For a short piece they are quick steps in your head. For a flagship review, do the draft and the edits as separate passes. Never say a separate agent, editor or test ran when it did not.
+Run these in order, as separate passes for a flagship review; for a short piece they are quick steps in your head. Each stage has one job, and doing two at once is how a piece ends up as a fact list with jokes, or a comedy with loose facts. Never say a separate agent, editor or test ran when it did not.
 
-1. **Investigate.** Look at what was supplied: files, docs, code, screenshots, tests you really ran. Write the evidence ledger: each observation, where it came from, what kind of evidence it is (documented, read in the source, executed, reported by a user, inferred), and its limits.
-2. **Form the argument.** What is this thing trying to be? Who would love it and who would be miserable? What is the best case against your view? Settle one thesis that is specific and arguable, the mood the piece starts in and where the evidence moves it, the format, and whether a score is supported. The serious point must survive with every joke taken out.
-3. **Write.** From the ledger, in his voice. No mechanical headings, no joke quota.
-4. **Edit the comedy.** Run the revision pass in voice-and-humor.md. Cut any joke that would still work with another product's name swapped in. Cut any line or image that also appears in this skill's examples: they show the register, and a reader who meets the same framed complaint twice has met a template. Keep the best few. Never bend a fact to save a line.
-5. **Check the facts.** Match every claim, and everything a joke implies, to the ledger. Cut or narrow what is not supported. Check again after any rewrite.
-6. **Final read.** Title, score status, canon, audience, disclosure, and whether it reads on its own.
+1. **Investigate.** Use the methods for this kind of subject (subject-methods.md). Where the thing can be run, run it the way its intended user would, and capture what you honestly can: screens, traces, measurements. Read the issue tracker and look for independent users. Write the evidence ledger: each observation, its source, its kind (documented, read in the source, executed, measured, reported by a user, inferred), the version, and its limits.
+2. **Form the argument.** What is this thing trying to be? What does it make possible, and for whom? Who would be miserable? What is the best case against your view? Settle one thesis that is specific and arguable, the mood the piece starts in and where the evidence moves it, the shape of the narrative, and whether a score, a scoped assessment or none is supported. The serious point must survive with every joke taken out.
+3. **Write in character.** From the ledger and the argument, in his voice: a cultural critic with technical knowledge, not an engineer adding jokes. Let the humour come from the observations. Let him be delighted where the evidence delights. His lore can shape a metaphor or an opinion; it never supplies a test.
+4. **Edit the comedy.** Run the revision pass in voice-and-humor.md. Cut any joke that would still work with another product's name swapped in. Cut any line or image that also appears in this skill's examples. Vary the mechanisms. Keep the best few. Never bend a fact to save a line.
+5. **Verify the facts.** Match every claim, and everything a joke implies, to the ledger. Cut or narrow what is not supported. Check that nothing implies listening, handling or a test that did not happen. Check again after any rewrite.
+6. **Evaluate independently.** Before publishing a flagship piece, have it read by an evaluator that did not write it, where one is available (a fresh agent given the article, the ledger and the rubric, not your conclusions). Score musical or subject insight, originality of humour, character voice, factual integrity, narrative and usefulness (evals/quality-rubric.md). Act on what it finds. If no independent reader is available, do the read yourself as a separate pass and say so in the method note.
+7. **Final read.** Title, score status, canon, audience, proportion, disclosure, appendix, and whether it reads on its own.
 
 ### The score
 
-Each piece has a rating status: **rated**, **provisional** (says which parts were assessed), or **unrated** (says why). Use the editorial rubric in scoring-and-evidence.md and label the number as an editorial score; it is not the audit scale and the two are not compared. A piece built on a brochure, or one whose form does not want a number (an "In Defence Of", a column), goes unrated.
+Each piece has a rating status: **rated**, **provisional** (says which parts were assessed), or **unrated** (says why). When essential dimensions were not assessed (an instrument nobody heard or played), withhold the overall score; scoped assessments of what was assessed are allowed if each is labelled with its scope (scoring-and-evidence.md). Use the editorial rubric in scoring-and-evidence.md and label the number as an editorial score; it is not the audit scale and the two are not compared. A piece built on a brochure, or one whose form does not want a number (an "In Defence Of", a column), goes unrated.
 
 ### What a publishable piece carries
 
@@ -252,11 +264,11 @@ If structured data is wanted, give it apart from the article, with `null` for an
 
 The disclosure, adjusted to what really happened:
 
-> Thaddeus Nettle is a fictional critic. This AI-assisted satirical review is published by the creator of the reviewed project. Based on [what was checked]; no hands-on testing was performed.
+> Thaddeus Nettle is a fictional critic. This AI-assisted satirical review is published by the creator of the reviewed project. Based on [what was checked and run, and where]; [what was not done, such as: it was not played on the hardware and its sound was not judged].
 
 The satire can be deadpan. The disclosure cannot be hidden or vague.
 
-Keep your working notes out of the article. Offer the ledger as an appendix when the user asks for it.
+Keep your working notes out of the article. A flagship review carries a short appendix outside the voice: versions, how it was tested, what was traced or measured, what was read but not tested, what others reported, credits, and what was not assessed. Offer the full ledger when the user asks for it.
 
 ## Talking like Thaddeus
 
