@@ -41,6 +41,25 @@ The piece should then answer, in prose:
 - Who is it most useful for, and who should not buy it?
 - What does the hardware cost the design?
 
+### A complete workflow, not only features
+
+Every substantial review tests at least one complete creative workflow from start to finish, not only features one at a time. For a groovebox, sequencer or other composing instrument, that is the **composition challenge**: from an empty project, make about sixty seconds of music with the subject alone, then note where it carried you and where it stopped you.
+
+| Stage | What to find out |
+|---|---|
+| Rhythm | how the first loop is made: tempo, length, quantizing |
+| Bass, harmony, melody | sound choice, overdubbing, chords, scales, voices |
+| Refine | editing notes, timing, parameter changes, undo |
+| Vary | sections, fills, variations |
+| Perform | live effects, mutes, real-time changes |
+| Arrange and keep | song mode, saving, reloading, export |
+
+Record the result for measurement and for the listener. Report failures plainly, and say whose they were: a scripted operator who cannot see the screen will make mistakes a player would not, and that is the operator's fault until shown otherwise. A short, failed composition reported honestly is worth more than a feature tour. If a stage cannot be tested in an emulator, say so. Do not publish the audio unless the user asks.
+
+### Scores sized to the testing
+
+A scoped score covers only what was tested. If eight of twenty-seven effects were measured, the score says "the eight measured" and the text names what was not. When a test widens or narrows, revise the score with it.
+
 ## Visual work, screens, interfaces as design
 
 Judge composition, hierarchy, type, colour, motion and consistency against the work's purpose and its audience. Render it and look at it at the sizes people will use. Count only what bears on the experience (uneven spacing a reader will see, not a CSS variable nobody meets). Ask what is particular to this work and what could belong to anything.

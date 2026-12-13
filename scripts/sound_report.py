@@ -287,7 +287,7 @@ def dropouts(mono: np.ndarray, sr: int) -> list[float]:
     w = int(0.01 * sr)
     out = []
     for s0, e0 in zip(starts, ends):
-        if e0 - s0 < n or e0 - s0 > 40 * n or s0 < w or e0 + w > len(mono):   # 1 to 40 ms: longer is a rest
+        if e0 - s0 < n or e0 - s0 > 100 * n or s0 < w or e0 + w > len(mono):   # 1 to 100 ms: longer is a rest
             continue
         before, after = mono[s0 - w: s0], mono[e0: e0 + w]
         if min(np.sqrt(np.mean(before ** 2)), np.sqrt(np.mean(after ** 2))) > 0.01:

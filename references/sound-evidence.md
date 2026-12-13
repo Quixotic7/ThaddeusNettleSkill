@@ -41,7 +41,7 @@ Every clip in `report.md` gets six checks. Each one says **ok**, **watch** (look
 | clipping | flat tops; below full scale this means it clipped *inside* and was turned down after | runs of 3+ identical samples at the peak |
 | distortion | aliasing and intermodulation: tones between a note's harmonics | only on a single note named with `--note` (an octave slip is forgiven); the loudest 300 ms, the strongest peak off the harmonics. Above −55 dB it says watch, never problem: tines, bells, FM, vibrato and breath put energy there by design, and the spectrogram decides |
 | noise | hiss, hum (50 / 60 Hz) in gaps and tails | the quieter half of the windows 20 dB under the loud part; needs a gap or a tail in the clip. Tonal quiet parts are the sound's own tails (an 808's boom), not noise |
-| crackle | clicks away from note starts; dropouts (1–40 ms of dead zero mid-sound) | 1 ms bursts of high-frequency energy against the 60 ms around them, over about −50 dBFS, and gone within 3 ms (a hat or snare stays bright longer and is a hit, not a click). Also each note's first 5 ms against its next 20–100 ms: +12 dB or more is an attack click (or a sharp attack by design, as drums have) |
+| crackle | clicks away from note starts; dropouts (1–100 ms of dead zero mid-sound) | 1 ms bursts of high-frequency energy against the 60 ms around them, over about −50 dBFS, and gone within 3 ms (a hat or snare stays bright longer and is a hit, not a click). Also each note's first 5 ms against its next 20–100 ms: +12 dB or more is an attack click (or a sharp attack by design, as drums have) |
 | quality | where the highs stop; coarse steps (bit depth); DC offset | the averaged spectrum 70 dB down; the smallest step between sample values |
 | interest | how much the sound moves (brightness, level, spectral change) and how much is in it (partials, noisiness) | 50 ms frames. A measure of movement and density, never of taste |
 
@@ -70,9 +70,32 @@ Each clip in the sheet asks for these. The listener can skip any of them.
 
 The sheet also asks what the listener used (headphones, monitors, a laptop) and has a free comment box for each clip.
 
+## Four layers, kept apart
+
+Every statement about a sound belongs to one layer. Write which.
+
+1. **Measured:** what the signal contains. "The 15th harmonic is 15 dB under the fundamental."
+2. **Perceived:** what a listener reported. "The publisher heard a xylophone."
+3. **Intended:** what the preset, engine or effect is meant to do, from its documentation, name, source or a comparison with its siblings. "Its sibling TINE EP keeps the bright strike and drops it in the body."
+4. **Judged:** whether it succeeds musically. That is Thaddeus's opinion, and it says so.
+
+A measurement explains an impression; it never proves a sound good or bad. Bright partials, beating and sharp attacks can all be design. Before calling something a fault, ask whether it is intended (documentation, the source, the preset's siblings), a preset choice, an engine defect, or the emulator, and say which of these the evidence can and cannot separate.
+
+## Comparisons and fair listening
+
+- **Compare against something.** For a named imitation (an electric piano, a flute, an 808), compare with the subject's own alternatives first (other presets or engines doing the same job), or with a reference recording the publisher has the rights to use. Match pitch and loudness (LUFS) before comparing.
+- **Loudness-match A/B pairs** (dry and processed, two presets) before they go to the listener, or tell the listener the difference. Louder is heard as better.
+- **Blind where it matters.** When the question is whether an effect changes anything, give the listener the clips under neutral names (A, B) and say afterwards which was which. A listener who knows which clip is "crushed" will tend to hear crushing.
+- **Repeat one clip.** Put one clip from an earlier sheet (or the same sheet) into a later sheet under a neutral name. If the listener hears it differently, report both hearings: the measurements stay fixed and the perception moved. In the first SLOOP test the same Rhodes file was heard as "a xylophone, with clicks" in one sitting and "a basic, clean Rhodes" in the next. A review built on the first sitting alone would have been wrong.
+- **Six presets are not twelve engines.** Say what share of the sound set was heard and measured, and do not generalise past it.
+
+## Publishing audio
+
+Do not host or publish clips by default; the publisher has decided against it. Describe them, give the measurements, and keep the files with the working notes. Publish audio only if the user asks for it for a particular piece, and only clips whose licence allows it.
+
 ## Rules
 
-1. **Name the listener.** By default: "heard by the publisher, on headphones". The user may ask for Thaddeus to speak of the listening in the first person ("I listened"). That is allowed only when the disclosure says plainly whose ears they were ("where Thaddeus says he listened, the ears were the publisher's") and names any interest the listener has. Never write "I listened" when nobody did.
+1. **Credit the listener in the text.** Where a listening impression is reported, say whose it is, in that sentence or paragraph, and in the disclosure as well. Never "I heard", even with a disclosure: a reader who skips the disclosure must not be misled. Record what they listened on, and name any interest they have (a listener who makes a rival product is still a fair listener, if the reader is told). Thaddeus may make a running joke of his deafness: the human listener as a department of his fictional publication ("the Office of Auditory Affairs"), whose verdicts he treats as useful, suspiciously subjective and occasionally vindicated. The joke never hides who heard what.
 2. **One listener is one opinion.** Report it as such. Do not turn one rating into "it sounds muddy".
 3. **Measure first, then compare. When ears and numbers disagree, look again.** Twice in the first test a listener caught what the check missed (attack clicks; a bright cluster of high harmonics that made a Rhodes sound like a xylophone), and once a listener's rating was a slip they corrected. Investigate, then report both. When a rating and a measurement disagree (rated "too bright", centroid 900 Hz), say both. Do not bend either.
 4. **A click from the script is a lead, not a verdict.** Check it on the spectrogram, and with the listener if there is one.
