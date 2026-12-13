@@ -79,3 +79,16 @@ Judge whether the argument holds and whether the reader can act on it. Facts are
 ## When the subject is the publisher's own
 
 Run the same methods. The disclosure says whose it is; the method does not soften.
+
+- **Say it first, and say everything.** The disclosure names every interest: who made it, who asked for the review, and any other subject in the piece that the publisher also made. No independence is claimed. Use the publisher's handle unless they ask for their name.
+- **Look for faults on purpose.** Plan at least as many checks aimed at weaknesses as at strengths, and report the ones that land. Score only what was tested, and withhold the overall score when the testing covers a small part of the product.
+- **Do not praise ambition.** Praise what was shown to work. A roadmap, a release note or a forum reply from the maker is the maker's claim; label it so.
+- **Check the docs against each other.** Fast projects leave sentences behind: a README count, a "coming soon", an untested note. Each contradiction a stranger would meet is a finding.
+
+## When the subject is your own apparatus
+
+If the thing under review was the test bench for earlier reviews (an emulator, a host, a measuring tool), its reliability is a finding about those reviews too.
+
+- **Do not validate it only with itself.** Compare against something independent: real hardware, another emulator, the firmware's own preview, or at least a second engine inside the host that shares no code with the first. Say which, and how independent it is.
+- **Re-run earlier findings that depend on it,** above all the surprising ones. If one does not reproduce, correct the earlier review the same day, with a revision note, and record the fault against the apparatus in the new one.
+- **Note what it decides for you.** An engine chosen silently, a level that differs between paths, controls that count differently: state them, because a measurement made without knowing them is not reproducible.
