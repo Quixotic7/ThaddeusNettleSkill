@@ -27,7 +27,7 @@ Investigate workflows, not screens. Where any way of running the thing exists (t
 - **State and recovery.** Modes, layers, hidden settings, what is lost without saving, how to get back to the start, what the screen tells you and what it does not.
 - **Physical compromise.** What the hardware's keys, knobs and labels force on the design.
 
-Capture what can be captured honestly: screenshots, MIDI traces, measurements of the audio output (level, timing, pitch content, spectral centroid). A measurement is not a listening impression. "Its spectral centroid fell from 1,700 to 1,200 Hz" is a fact; "it sounds darker" is a claim about hearing. Without real listening, describe what changed and say that it was measured, not heard.
+Capture what can be captured honestly: screenshots, MIDI traces, measurements of the audio output (level, timing, pitch content, spectral centroid). A measurement is not a listening impression. "Its spectral centroid fell from 1,700 to 1,200 Hz" is a fact; "it sounds darker" is a claim about hearing. Without real listening, describe what changed and say that it was measured, not heard. For recorded clips, run the sound report and offer the listening sheet: [sound-evidence.md](sound-evidence.md).
 
 Use one version throughout. If the thing run and the thing read differ (an emulator built from an older commit), name both.
 

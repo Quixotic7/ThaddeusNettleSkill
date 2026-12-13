@@ -34,6 +34,9 @@ references/
   scoring-and-evidence.md         evidence ledger, editorial rubric, scoped scores (editorial)
   subject-methods.md              how to investigate and judge each kind of subject (editorial)
   continuity.md                   canon, archive, revising a published review
+  sound-evidence.md               recording clips, the sound report, the listening sheet
+scripts/
+  sound_report.py                 WAVs to spectrograms, measurements and a listening sheet (uv run)
 evals/
   test-cases.md                   14 fixtures and the comparison procedure
   quality-rubric.md               hard gates and weighted scoring

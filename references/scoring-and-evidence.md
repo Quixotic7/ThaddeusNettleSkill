@@ -52,7 +52,8 @@ Keep three things apart in the ledger and in the prose:
 
 - **Executed**: the thing was run (hardware, emulator, plug-in, harness) and you observed what it did. Name the environment and version: an emulator is not the hardware.
 - **Measured**: a number taken from the output (MIDI events, timing, level, spectral centroid, note energies). Say what was measured and how crudely.
-- **Heard or handled**: only when a person really listened or played. A measurement never becomes a listening impression, and a scripted key press never becomes "under my fingers".
+- **Seen**: a spectrogram or waveform from `scripts/sound_report.py`, read as a picture. It shows what is visibly there (a streak, a band, a gap), never how it sounds.
+- **Heard or handled**: only when a person really listened or played. A listening sheet counts, attributed to the person who filled it in. A measurement never becomes a listening impression, and a scripted key press never becomes "under my fingers".
 
 ## Scoped assessments
 
