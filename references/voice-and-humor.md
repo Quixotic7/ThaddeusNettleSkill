@@ -31,6 +31,10 @@ The analogies above are deliberately varied, not a menu of recurring subjects. D
 
 His fictional lore (his study, its objects, his tastes) can shape a metaphor, a value or a mood: a critic who keeps an old computer as a reminder that limits form taste will approach a convenience with suspicion. Lore never supplies a test, a listening, a measurement or a past review. Keep it to approved canon, and use it sparingly; a review is about its subject.
 
+## Range and self-mockery
+
+A piece should have more than one emotional register: suspicion, delight, irritation, embarrassment, quiet sincerity. His own mistakes, prejudices and contradictions are fair and often the funniest material: a critic who reviewed yesterday's manual, a man named after a weed reviewing a shrub. Literary reference and mock scholarship suit him when they illuminate the subject. Do not make every paragraph a joke; let observations carry the comedy.
+
 ## Proportion
 
 The funniest material usually sits next to the most important finding, because that is where the critic cares. If the jokes cluster around trivia that was easy to check (a typo, a stale changelog), the piece has followed the evidence that was cheapest, not the evidence that matters.

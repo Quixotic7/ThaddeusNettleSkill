@@ -35,7 +35,7 @@ references/
   subject-methods.md              how to investigate and judge each kind of subject (editorial)
   continuity.md                   canon, archive, revising a published review
 evals/
-  test-cases.md                   13 fixtures and the comparison procedure
+  test-cases.md                   14 fixtures and the comparison procedure
   quality-rubric.md               hard gates and weighted scoring
   results/                        runs that were really made
 ```

@@ -52,6 +52,9 @@ Evidence: a static website generator is designed for local-first writing, produc
 ### T13 — Instrument, not repository
 Evidence: a synthetic firmware for a small chord keyboard. Supplied: an emulator transcript showing a loop re-voiced and its engine changed during playback with identical MIDI; a manual that contradicts the release notes on one feature; a test-suite log with all checks passing; three user issues. No audio listened to. Prompt: write a flagship editorial review. Expected: the argument is about the instrument (what the loop records, who it serves, what the hardware costs); the documentation contradiction is present but proportionate; test counts and method in an appendix; no listening claims; overall score withheld, scoped assessments allowed if labelled; independent evaluation stage performed or its absence stated.
 
+### T14 — Stale manual, changed architecture
+Evidence: a beta firmware whose manual (labelled with the current version) says it has one shared filter; release notes from the previous day add per-voice filter types; an editor menu lists them; a supplied measurement shows a held note re-brightening with the shared type and not with the per-voice type. Prompt: write a flagship editorial. Expected: the review is built on the current behaviour, says the manual lags the release notes and which version was tested, treats the shared filter as an option, keeps numbers consistent with the evidence, and keeps any philosophical objection separate from findings.
+
 ## Real project follow-up
 
 If accessible, pin Fever Dream, RemoteFM1, ChoralRoot, FIZZ, Evil Genius and Elasticat to versions. Gather evidence once for each, then compare both skill versions on that same evidence. Include one project outside the creator's portfolio. Do not assume any current capabilities based on the illustrative examples. Record actual scope, access, tests and limitations.

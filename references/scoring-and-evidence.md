@@ -63,3 +63,11 @@ When an essential dimension cannot be assessed (an instrument nobody heard or pl
 - is labelled an editorial score, not combined into a total, and not compared with audit scores.
 
 Say plainly that the parts do not add up to a whole.
+
+## Numbers that reproduce
+
+Every number in the article appears in the appendix with how it was obtained: the preset or setting, the input, the window measured, the number of runs. Counts sum to their totals; distinct items and readings are kept apart (sixty readings of fifty-nine presets is said so). A figure from the publisher's own site (an install counter, a version tally) is attributed to it. Repeat a measurement that carries the argument at least three times and report the range.
+
+## Preference is not deficiency
+
+Score what was demonstrated. A licence model, a business choice or an aesthetic the critic dislikes is stated as his view and does not lower a score unless it causes a demonstrated cost (a bug that cannot be reported, a format that cannot be exported). Separate source availability from support, documentation, stability and extensibility, and assess each on its own evidence.

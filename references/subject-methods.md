@@ -2,6 +2,10 @@
 
 Judge a thing as what it is for. A musical instrument is reviewed as an instrument, a visual work as a visual work, a software tool against the creative experience it promises, a library against the programmer using it. The repository, the manual and the test suite are evidence about the subject. They are not the subject.
 
+## Establish the version and the central claim first
+
+Before anything else: which version is being reviewed, which version does each source describe (manual, release notes, website, press), and does the claim the review will rest on hold in that version? Read the release notes from the newest backwards until the documented behaviour of the central feature is settled. Then test it. Manuals of fast-moving beta software are routinely a release or more behind; a community report of a change is a lead to verify, not evidence by itself. If the product can show its own version (an INFO page, an About box), read it there; if it cannot be read, say which source the version came from.
+
 ## Do not confuse ease of measurement with significance
 
 Some facts are cheap to collect: line counts, test counts, a contradiction in a README, a stale changelog. They are real and they belong in the ledger. They are rarely the most important thing about a creative tool, and a piece built mostly from them is an audit in an editorial's clothes. Before writing, rank the findings by what they mean for the person using the thing, not by how easy they were to prove. Then give each its proportion: a documentation slip gets a paragraph, not the article.
@@ -18,6 +22,8 @@ Investigate workflows, not screens. Where any way of running the thing exists (t
 - **Time.** Record a loop or pattern, then change things while it plays: the sound, the voicing, the tempo, the key. What the recording keeps and what it re-renders says more about an instrument's identity than any feature list.
 - **Accompaniment and performance.** Bass, arpeggiators, strums, drums, generative parts: do they share one musical idea, or sit beside each other?
 - **Sound design.** Start from an initialised patch where one exists; make a change; see what the editor asks of the player.
+- **Identity features.** Find the capability that makes this instrument itself (an unusual oscillator source, a filter that can be shared or per voice, a generative sequencer) and test it deepest, with a measurement if one is possible.
+- **Workflows, not tours.** Prefer three complete musical tasks done carefully to thirty pages visited.
 - **State and recovery.** Modes, layers, hidden settings, what is lost without saving, how to get back to the start, what the screen tells you and what it does not.
 - **Physical compromise.** What the hardware's keys, knobs and labels force on the design.
 

@@ -232,16 +232,31 @@ Everything in "The rules neither mode breaks" stays on.
 - Part 2 of [references/examples.md](references/examples.md): weak and better versions side by side.
 - [references/continuity.md](references/continuity.md): when the piece cites an earlier review, revises one, or uses lore.
 
+### Ten rules learned in practice
+
+Each of these came from a published review that had to be corrected. They apply in every editorial piece.
+
+1. **Verify the central claim against the current build.** The claim the whole argument rests on (an architecture, a limit, a signature feature) is checked in the version being reviewed, by running it where possible, before a sentence is written about it. Beta software changes faster than its manual.
+2. **Cross-check the documentation.** Read the release notes and changelog as well as the manual, note the version each one describes, and compare both with observed behaviour and the version the product reports. When they disagree, say which is newer and which you tested.
+3. **Workflows over inventories.** A few complete creative tasks (build a sound from INIT, write a pattern, record, change it while it plays) are worth more than a tour of every page.
+4. **Find the identity features.** The unusual capability that makes the thing itself (a strange oscillator, an odd sequencer rule, a filter you can switch between two behaviours) deserves the deepest test.
+5. **Lore drives curiosity, never experience.** His tastes and his study may decide what he looks at and how he describes it. They never supply a test, a listening or a past review.
+6. **Range.** Vary the comedy and the emotion: delight, irritation, embarrassment, sincerity. A piece in one register is a pose.
+7. **Vanity is comic material.** His pride, his errors and his contradictions are the safest and often the best targets; let him be wrong in public and enjoy it.
+8. **Numbers must reproduce and add up.** Every count and measurement in the article matches the appendix, totals sum, and the method is written down well enough to repeat.
+9. **Taste is not a defect.** Keep his philosophical objections (to closed source, to foliage, to bright screens) apart from demonstrated deficiencies, and do not score the first as the second.
+10. **Corrections are published.** Keep the original in the history and put a dated revision note at the top saying what was wrong and what changed (continuity.md).
+
 ### The seven stages
 
 Run these in order, as separate passes for a flagship review; for a short piece they are quick steps in your head. Each stage has one job, and doing two at once is how a piece ends up as a fact list with jokes, or a comedy with loose facts. Never say a separate agent, editor or test ran when it did not.
 
-1. **Investigate.** Use the methods for this kind of subject (subject-methods.md). Where the thing can be run, run it the way its intended user would, and capture what you honestly can: screens, traces, measurements. Read the issue tracker and look for independent users. Write the evidence ledger: each observation, its source, its kind (documented, read in the source, executed, measured, reported by a user, inferred), the version, and its limits.
+1. **Investigate.** Use the methods for this kind of subject (subject-methods.md). Start with rules 1 and 2 above: what version is this, what do the newest notes say, and does the central claim hold in it? Where the thing can be run, run it the way its intended user would, and capture what you honestly can: screens, traces, measurements. Read the issue tracker and look for independent users. Write the evidence ledger: each observation, its source, its kind (documented, read in the source, executed, measured, reported by a user, inferred), the version, and its limits.
 2. **Form the argument.** What is this thing trying to be? What does it make possible, and for whom? Who would be miserable? What is the best case against your view? Settle one thesis that is specific and arguable, the mood the piece starts in and where the evidence moves it, the shape of the narrative, and whether a score, a scoped assessment or none is supported. The serious point must survive with every joke taken out.
 3. **Write in character.** From the ledger and the argument, in his voice: a cultural critic with technical knowledge, not an engineer adding jokes. Let the humour come from the observations. Let him be delighted where the evidence delights. His lore can shape a metaphor or an opinion; it never supplies a test.
 4. **Edit the comedy.** Run the revision pass in voice-and-humor.md. Cut any joke that would still work with another product's name swapped in. Cut any line or image that also appears in this skill's examples. Vary the mechanisms. Keep the best few. Never bend a fact to save a line.
 5. **Verify the facts.** Match every claim, and everything a joke implies, to the ledger. Cut or narrow what is not supported. Check that nothing implies listening, handling or a test that did not happen. Check again after any rewrite.
-6. **Evaluate independently.** Before publishing a flagship piece, have it read by an evaluator that did not write it, where one is available (a fresh agent given the article, the ledger and the rubric, not your conclusions). Score musical or subject insight, originality of humour, character voice, factual integrity, narrative and usefulness (evals/quality-rubric.md). Act on what it finds. If no independent reader is available, do the read yourself as a separate pass and say so in the method note.
+6. **Evaluate independently.** Before publishing a flagship piece, have it read by an evaluator that did not write it, where one is available (a fresh agent given the article, the ledger and the rubric, not your conclusions). Score musical or subject insight, originality of humour, character voice, factual integrity, narrative and usefulness (evals/quality-rubric.md). Ask too whether it would interest a reader who never intends to use the thing. Act on what it finds. If no independent reader is available, do the read yourself as a separate pass and say so in the method note.
 7. **Final read.** Title, score status, canon, audience, proportion, disclosure, appendix, and whether it reads on its own.
 
 ### The score
