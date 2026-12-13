@@ -12,6 +12,12 @@ Some facts are cheap to collect: line counts, test counts, a contradiction in a 
 
 Ask of every finding: would a musician (or designer, or writer) feel this in the first hour, the first month, or never? Lead with what they would feel.
 
+
+**Weight by significance, not by ease.** List what is most significant about the subject before testing anything, and give each part attention in proportion to that, not to how easy it is to check. Counting repositories, files or catalog entries is easy and rarely the point. Separate three levels and say which each claim rests on: **understanding the architecture** (from code and docs: allowed, and often necessary), **verifying the implementation** (tests run, behaviour measured), and **evaluating the experience** (what a person meets: needs use, often a human). Discuss the first freely; claim the third only when it happened.
+
+**Architecture is not experience.** Many repositories, modules or formats are not by themselves a fault; judge the complexity a user actually meets (install routes, names, contradictory status, a front page that does not explain). Before calling metadata wrong, check whether the difference is a filter, a variant or a build (a "5 versus 3" can be a text search against a field).
+
+**Build something.** For a platform that hosts other people's work, make the smallest thing it can host, privately, by its documented route, and report every step that helped or hindered. Do not publish it to a public catalog without the user's approval, and remove any trace it leaves in a browser or host.
 ## Musical instruments, synthesizers, firmware, music software
 
 The central questions, from character.md, are musical: what does it make possible, what does it make difficult, who would love it, who would be miserable, what does it do that its inspiration did not.
@@ -83,7 +89,7 @@ Run the same methods. The disclosure says whose it is; the method does not softe
 - **Say it first, and say everything.** The disclosure names every interest: who made it, who asked for the review, and any other subject in the piece that the publisher also made. No independence is claimed. Use the publisher's handle unless they ask for their name.
 - **Look for faults on purpose.** Plan at least as many checks aimed at weaknesses as at strengths, and report the ones that land. Score only what was tested, and withhold the overall score when the testing covers a small part of the product.
 - **Do not praise ambition.** Praise what was shown to work. A roadmap, a release note or a forum reply from the maker is the maker's claim; label it so.
-- **Check the docs against each other.** Fast projects leave sentences behind: a README count, a "coming soon", an untested note. Each contradiction a stranger would meet is a finding.
+- **Check the docs against each other.** Fast projects leave sentences behind: a README count, a "coming soon", an untested note. Each contradiction a stranger would meet is a finding. Quote a web page as a visitor sees it, with its scripts running: raw HTML fetched without scripts can contain lines the page hides (a "coming soon" banner switched off by data).
 
 ## When the subject is your own apparatus
 
@@ -91,4 +97,5 @@ If the thing under review was the test bench for earlier reviews (an emulator, a
 
 - **Do not validate it only with itself.** Compare against something independent: real hardware, another emulator, the firmware's own preview, or at least a second engine inside the host that shares no code with the first. Say which, and how independent it is.
 - **Re-run earlier findings that depend on it,** above all the surprising ones. If one does not reproduce, correct the earlier review the same day, with a revision note, and record the fault against the apparatus in the new one.
+- **The laboratory validation standard.** For every measured finding that leaves the lab: pin the builds (versions and hashes); say which execution path ran (native, recompiled, emulated) and which host; compare two paths where the host allows and say what the paths share (a shared audio output is not independent); state what the comparison covers and what it does not (matching harmonics are not matching envelopes, effects or voices); repeat a surprising fault before publishing it; and treat a fault that does not repeat as unexplained, assigning it to neither firmware nor host.
 - **Note what it decides for you.** An engine chosen silently, a level that differs between paths, controls that count differently: state them, because a measurement made without knowing them is not reproducible.
