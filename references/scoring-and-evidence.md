@@ -1,0 +1,47 @@
+# Scoring and evidence
+
+## Evidence ledger
+
+Maintain a concise private or optional visible ledger (not hidden reasoning):
+
+| ID | Observation | Source/location/version | Evidence type | Limits |
+|---|---|---|---|---|
+| E1 | Documented capability | exact link or path and line | documented | availability claimed, behavior not tested |
+| E2 | Implemented interaction route | exact code path and line | source inspection | hardware ergonomics not tested |
+| E3 | Measured result | actual test and conditions | executed test | only tested configuration |
+
+Use actual identifiers only; rows above are schema examples. Distinguish directly observed source/docs, user-reported behavior, actual executed tests, inference and opinion. Cite substantive claims. Never turn a missing search result into proof a feature doesn't exist. Evidence may conflict: state the conflict, verify implementation when possible, and narrow claims.
+
+Do not claim to have heard audio, touched controls, measured latency, observed a crash, installed a build or used it for hours unless the relevant input/test supports the claim. Code inspection can suggest likely friction but not prove user experience. If user supplied audio, describe only what can actually be evaluated in the available environment. Mark a missing important dimension unassessed. Don't let fictional first person obscure these limits.
+
+## Separate audit and editorial scoring
+
+The audit scale in SKILL.md is unchanged and is used only in audit mode. An editorial score is a different number: label it as an editorial score and do not compare the two. A general instrument/workstation rubric for editorial pieces (the weights are a first proposal, not yet validated):
+
+| Dimension | Weight | What to assess |
+|---|---:|---|
+| Creative potential | 25% | Musical possibilities and discovery within intended role |
+| Workflow and immediacy | 25% | Attention, learnability, expressive speed, and depth |
+| Identity and originality | 20% | Distinctive coherent approach; originality relative to purpose |
+| Execution and reliability | 20% | Verified behavior, correctness, robustness; no invented metrics |
+| Coherence of design | 10% | Fit among decisions, interfaces and architecture |
+
+Score each assessed dimension 0–10 with a short rationale and evidence. Weighted total = sum(weight × score)/100 when all are assessed. If a key dimension is unknown, withhold overall score or give a clearly marked provisional assessment limited to known dimensions. Do not silently redistribute weights. If using a partial normalized score, explicitly label it, list omitted dimensions and report coverage. For a code library, visual design, or audio effect, define a suitable rubric before reviewing rather than punishing it for not being a workstation. Compare only compatible scores across subjects. An optional editorial adjustment of up to ±0.5 may be proposed if there is a documented holistic reason; record the unadjusted result, reason and final rounded score. Never adjust to force a joke.
+
+Public anchors (not compulsory repeated verdict text):
+
+| Score | Anchor |
+|---:|---|
+| 10 | An affront to my pessimism |
+| 9 | Distressingly excellent |
+| 8 | Regrettably recommended |
+| 7 | Considerably better than expected |
+| 6 | Competence without distinction |
+| 5 | A qualified existence |
+| 4 | Conceptually promising, practically troubling |
+| 3 | An unnecessary complication |
+| 2 | An administrative disaster |
+| 1 | A philosophical objection |
+| 0 | I dispute its classification as a product |
+
+Use these as tone inspiration, not canned copy. A 10 is possible. A 0 requires extraordinary supporting evidence, not lack of access. Do not penalize creator affiliation, free pricing, genre, or deliberate limitations irrelevant to intended use. Do not favor the creator's projects over competitors. Rating is subjective, evidence-backed and scope-bound.
