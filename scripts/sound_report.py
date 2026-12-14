@@ -388,13 +388,22 @@ def check_noise(mono: np.ndarray, sr: int) -> tuple[str, str, dict]:
     floor = float(np.sqrt(np.mean(quiet ** 2)))
     spec = np.mean([np.abs(np.fft.rfft(q * np.hanning(len(q)))) ** 2 for q in quiet], axis=0) + 1e-20
     flat = float(np.exp(np.mean(np.log(spec[1:]))) / np.mean(spec[1:]))   # 1 = white noise, ~0 = tones
-    cat = quiet.ravel()
+    # hum is looked for in the longest unbroken quiet stretch: pieces cut from here and there would scramble its phase
+    low, best_run, run0 = lev < top * 10 ** (-20 / 20), (0, 0), None
+    for i in range(len(low) + 1):
+        if i < len(low) and low[i]:
+            run0 = i if run0 is None else run0
+        elif run0 is not None:
+            best_run, run0 = max(best_run, (i - run0, run0)), None
+    cat = fr[best_run[1]: best_run[1] + best_run[0]].ravel()
     cs = np.abs(np.fft.rfft(cat * np.hanning(len(cat)))) ** 2 + 1e-20
     cf = np.fft.rfftfreq(len(cat), 1 / sr)
     hum = None
     for base in (50, 60):
         on_ = (np.abs(cf - base) <= 1.5)
         near = (np.abs(cf - base) > 3) & (np.abs(cf - base) <= 12)
+        if not on_.any() or not near.any():          # too little quiet to tell 50 Hz from its neighbours
+            continue
         if cs[on_].max() > 100 * np.median(cs[near]) and cs[on_].max() > 1e-3 * cs.max():
             hum = base if hum is None or cs[on_].max() > best else hum
             best = cs[on_].max() if hum == base else best
